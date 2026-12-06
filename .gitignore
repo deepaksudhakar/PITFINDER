@@ -1,0 +1,5 @@
+﻿.vscode/
+*.exe
+*.dll
+captured_image.jpg
+__pycache__/
